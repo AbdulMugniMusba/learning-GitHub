@@ -1,2 +1,2 @@
 # learning-GitHub
-learning git hun
+learning git hub
